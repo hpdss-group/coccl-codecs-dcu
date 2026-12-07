@@ -11,7 +11,7 @@ runtime yet, start with its README, then come back here.
 This repository is part of the COCCL ecosystem:
 
 - **Upstream:** [COCCL](https://github.com/hpdss-group/COCCL), the collective communication library with pluggable compression
-- **Runtime:** [R-COCCL](https://github.com/HYGON-AI/R-COCCL-das), the ROCm/HIP port of COCCL for Hygon DCUs, included in Hygon's Guanghe software stack; its `rccl-coccl-dcu` runtime loads these codec plugins
+- **Runtime:** [R-COCCL](https://github.com/HYGON-AI/R-COCCL-das), the ROCm/HIP port of COCCL for Hygon DCUs, part of the HYGON Industry Ecological Cooperation Organization (HIECO) ecosystem; its `rccl-coccl-dcu` runtime loads these codec plugins
 
 ```
   coccl-codecs-dcu (this repo)              rccl-coccl-dcu (runtime)
