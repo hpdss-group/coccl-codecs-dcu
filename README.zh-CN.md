@@ -10,7 +10,7 @@
 本仓库是 COCCL 生态的一部分：
 
 - **上游：**[COCCL](https://github.com/hpdss-group/COCCL)，支持可插拔压缩的集合通信库
-- **运行时：**[R-COCCL](https://github.com/HYGON-AI/R-COCCL-das)，COCCL 面向海光 DCU 的 ROCm/HIP 移植，已纳入海光光合软件栈；其 `rccl-coccl-dcu` 运行时负责加载本仓库的编解码插件
+- **运行时：**[R-COCCL](https://github.com/HYGON-AI/R-COCCL-das)，COCCL 面向海光 DCU 的 ROCm/HIP 移植，已纳入海光光合组织；其 `rccl-coccl-dcu` 运行时负责加载本仓库的编解码插件
 
 ```
   coccl-codecs-dcu（本仓库）                rccl-coccl-dcu（运行时）
