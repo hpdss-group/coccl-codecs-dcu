@@ -1,0 +1,40 @@
+# NOTICE
+
+This repository contains code from several upstream projects under different
+licenses. Each component keeps its original copyright and license text.
+
+## COCCL compressor ABI adapters
+
+- Origin: this project
+- License: BSD-3-Clause
+- Copyright: Copyright (c) 2026, the coccl-codecs-dcu authors
+- Files: `dietgpu/adapter/`, build files, tests
+
+## DietGPU
+
+- Origin: Meta Platforms, Inc. DietGPU
+- License: MIT (`LICENSES/MIT-dietgpu.txt`)
+- Copyright: Copyright (c) Meta Platforms, Inc. and affiliates
+- Modifications: HIP port for Hygon DCU, bf16 handling, COCCL ABI-9 adapter,
+  build system changes. This is a modified version and is not the original
+  upstream code.
+
+## sdp4bit
+
+- Origin: Microsoft sdp4bit
+- License: Apache-2.0 (`LICENSES/Apache-2.0-sdp4bit.txt`)
+- Modifications: DCU/HIP build and integration with the COCCL ABI-9 adapter.
+  This notice is the prominent change notice required by Apache-2.0 §4(b).
+  This component is lossy and experimental.
+
+## fast_hadamard_transform
+
+- Origin: Tri Dao, fast_hadamard_transform
+- License: BSD-3-Clause (`LICENSES/BSD-3-Clause-hadamard.txt`)
+- Copyright: Copyright (c) 2023, Tri Dao
+- Modifications: none beyond inclusion in the sdp4bit build.
+
+## Redistribution
+
+Binary archives that include `libdietgpu.so` or `libsdp4bit.so` must also
+include the `LICENSES/` directory and this NOTICE file.
