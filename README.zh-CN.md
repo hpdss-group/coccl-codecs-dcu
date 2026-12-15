@@ -6,16 +6,16 @@
 本仓库编译 ABI 9 共享库插件，由配套运行时仓库 `rccl-coccl-dcu` 在运行时加载，
 不能单独使用。请把两个仓库克隆到同一级目录：
 
-本仓库是 COCCL 生态的一部分：
-
-- **上游：**[COCCL](https://github.com/hpdss-group/COCCL)，支持可插拔压缩的集合通信库
-- **运行时：**[R-COCCL](https://github.com/HYGON-AI/R-COCCL-das)，COCCL 面向海光 DCU 的 ROCm/HIP 移植，已纳入海光光合组织；其 `rccl-coccl-dcu` 运行时负责加载本仓库的编解码插件
-
 ```
 workspace/
 ├── rccl-coccl-dcu/       运行时仓库（打了补丁的 RCCL + 压缩器 SDK）
 └── coccl-codecs-dcu/     本仓库
 ```
+
+本仓库是 COCCL 生态的一部分：
+
+- **上游：**[COCCL](https://github.com/hpdss-group/COCCL)，支持可插拔压缩的集合通信库
+- **运行时：**[R-COCCL](https://github.com/HYGON-AI/R-COCCL-das)，COCCL 面向海光 DCU 的 ROCm/HIP 移植，已纳入海光光合组织；其 `rccl-coccl-dcu` 运行时负责加载本仓库的编解码插件
 
 运行时另带两个透传插件（`raw`、`p2p`）；本仓库提供真正的压缩器：
 

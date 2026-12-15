@@ -8,16 +8,16 @@ This repository builds ABI-9 shared-object plugins loaded at run time by the
 companion runtime repository `rccl-coccl-dcu`. It is not usable by itself.
 Clone the two repositories side by side:
 
-This repository is part of the COCCL ecosystem:
-
-- **Upstream:** [COCCL](https://github.com/hpdss-group/COCCL), the collective communication library with pluggable compression
-- **Runtime:** [R-COCCL](https://github.com/HYGON-AI/R-COCCL-das), the ROCm/HIP port of COCCL for Hygon DCUs, part of the HYGON Industry Ecological Cooperation Organization (HIECO) ecosystem; its `rccl-coccl-dcu` runtime loads these codec plugins
-
 ```
 workspace/
 ├── rccl-coccl-dcu/       runtime repository (patched RCCL + compressor SDK)
 └── coccl-codecs-dcu/     this repository
 ```
+
+This repository is part of the COCCL ecosystem:
+
+- **Upstream:** [COCCL](https://github.com/hpdss-group/COCCL), the collective communication library with pluggable compression
+- **Runtime:** [R-COCCL](https://github.com/HYGON-AI/R-COCCL-das), the ROCm/HIP port of COCCL for Hygon DCUs, part of the HYGON Industry Ecological Cooperation Organization (HIECO) ecosystem; its `rccl-coccl-dcu` runtime loads these codec plugins
 
 The runtime also ships two pass-through plugins (`raw`, `p2p`); this repository
 contains the actual codecs:
