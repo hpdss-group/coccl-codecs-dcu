@@ -4,8 +4,9 @@ COCCL ABI-9 adapter around SDP4Bit: Hadamard transform plus 4-bit (or 8-bit)
 quantization before transport.
 
 **This codec is lossy.** It is not part of the lossless path and is not
-recommended for training. An intermittent NaN on the training path is a known,
-unresolved issue.
+recommended for training. The intermittent NaN seen in training with earlier
+runtime releases was a runtime receive-buffer aliasing bug fixed in runtime
+0.2.0 (`coccl_dcu@55e2690`); the codec itself remains experimental and lossy.
 
 ## Layout
 
@@ -29,15 +30,17 @@ unresolved issue.
 
 ## Build
 
-From the repository root:
+From the repository root (the runtime must already be built, e.g. via
+`make new` in `rccl-coccl-dcu`):
 
 ```bash
 COCCL_ROOT=/path/to/rccl-coccl-dcu/src/coccl-extend \
-NCCL_INCLUDE=/path/to/rccl/build-extend/include make -C sdp4bit
+NCCL_INCLUDE=/path/to/rccl-coccl-dcu/build/include make -C sdp4bit
 ```
 
 The plugin is written to `build/libsdp4bit.so`. Copy it into the runtime's
-plugin directory and list `sdp4bit` in `compressor_plugins.compressors`.
+plugin directory (`build/plugins/` or a bundle's `plugins/`) and list `sdp4bit`
+in `compressor_plugins.compressors`.
 
 ## Modifications
 
